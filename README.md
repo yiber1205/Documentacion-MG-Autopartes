@@ -4,6 +4,7 @@ Yiber Esteban Doncel Zapata · ADSO Ficha 3489277
 ## Documentos
 - [Documento del proyecto formativo](MG_Autopartes_Proyecto_Formativo.pdf)
 - [Requerimientos](Requerimientos%20MG%20autopartes.pdf)
+- [Perfil SGVA](SGVA%20PERFILpdf.pdf)
 
 ## Diagramas
 
